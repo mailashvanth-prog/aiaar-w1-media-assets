@@ -1,0 +1,84 @@
+{
+  "constellation": {
+    "frames": 96,
+    "decoded": 96,
+    "size": "1280x720",
+    "loadAllMs": 588,
+    "drawMedianMs": 0,
+    "drawP95Ms": 0
+  },
+  "earth": {
+    "frames": 80,
+    "decoded": 80,
+    "size": "1280x720",
+    "loadAllMs": 272,
+    "drawMedianMs": 0,
+    "drawP95Ms": 0
+  },
+  "deck": {
+    "frames": 96,
+    "decoded": 96,
+    "size": "1280x720",
+    "loadAllMs": 233,
+    "drawMedianMs": 0,
+    "drawP95Ms": 0.1
+  },
+  "chain": {
+    "frames": 96,
+    "decoded": 96,
+    "size": "1280x720",
+    "loadAllMs": 240,
+    "drawMedianMs": 0,
+    "drawP95Ms": 0.1
+  },
+  "constellation-m": {
+    "frames": 96,
+    "decoded": 96,
+    "size": "720x406",
+    "loadAllMs": 256,
+    "drawMedianMs": 0,
+    "drawP95Ms": 0.1
+  },
+  "earth-m": {
+    "frames": 80,
+    "decoded": 80,
+    "size": "720x406",
+    "loadAllMs": 332,
+    "drawMedianMs": 0,
+    "drawP95Ms": 0
+  },
+  "deck-m": {
+    "frames": 96,
+    "decoded": 96,
+    "size": "720x406",
+    "loadAllMs": 266,
+    "drawMedianMs": 0,
+    "drawP95Ms": 0
+  },
+  "chain-m": {
+    "frames": 96,
+    "decoded": 96,
+    "size": "720x406",
+    "loadAllMs": 199,
+    "drawMedianMs": 0,
+    "drawP95Ms": 0
+  },
+  "ignition": {
+    "duration": 8,
+    "w": 1280,
+    "h": 720,
+    "note": "webm tested; this Chromium build has no H.264, mp4 checked with ffprobe"
+  },
+  "smoke": {
+    "duration": 7,
+    "w": 1280,
+    "h": 720,
+    "note": "webm tested; this Chromium build has no H.264, mp4 checked with ffprobe"
+  },
+  "pedestal": {
+    "duration": 7.5,
+    "w": 1280,
+    "h": 720,
+    "note": "webm tested; this Chromium build has no H.264, mp4 checked with ffprobe"
+  }
+}

@@ -8,5 +8,7 @@ __pycache__/
 .pytest_cache/
 # tooling
 lab/node_modules/
-qa/
+qa/media/
+qa/shots/
+qa/vendor/
 media-src/

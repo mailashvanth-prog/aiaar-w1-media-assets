@@ -1,0 +1,12 @@
+# secrets
+.env
+.env.bak
+# runtime output
+generated/
+logs/
+__pycache__/
+.pytest_cache/
+# tooling
+lab/node_modules/
+qa/
+media-src/

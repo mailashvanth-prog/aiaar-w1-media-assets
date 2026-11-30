@@ -1,0 +1,8 @@
+{
+  "count": 80,
+  "width": 720,
+  "height": 406,
+  "fps": 10,
+  "pattern": "f_%03d.webp (1-based)",
+  "source": "A5-night-earth.mp4"
+}

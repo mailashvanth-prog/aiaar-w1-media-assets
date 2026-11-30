@@ -1,0 +1,8 @@
+{
+  "count": 96,
+  "width": 1280,
+  "height": 720,
+  "fps": 12,
+  "pattern": "f_%03d.webp (1-based)",
+  "source": "A4-glass-constellation.mp4"
+}
